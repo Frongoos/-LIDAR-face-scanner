@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LIDARscanner footprint lib") (type "KiCad") (uri "C:/Users/peter/Engineering/Projects/LIDAR face scanner/LIDARscanner footprint lib.pretty") (options "") (descr ""))
+)

@@ -4,15 +4,19 @@ Vs: 3.3V
 
 
 
-
+STM32L412K8U: 
 
 VL53L0X API : https://www.st.com/resource/en/user_manual/um2039-world-smallest-timeofflight-ranging-and-gesture-detection-sensor-application-programming-interface-stmicroelectronics.pdf
 
-STM32G070CB:  
 
 Two DC encoded motors: https://www.digikey.co.uk/en/products/detail/dfrobot/FIT0450/7597205. Max current draw of 2 is 0.34A
 
-5V input is stepped down to 3.3V with MC3066
+3.3V regulator https://www.diodes.com/assets/Datasheets/AZ1117C.pdf
+
 
 
 USB ESD protection: https://www.digikey.co.uk/en/products/detail/stmicroelectronics/USBLC6-2SC6/1040559
+
+CURRENT LIMITER AND
+
+New boost converter for motors https://www.diodes.com/assets/Datasheets/AZ34063U.pdf
