@@ -9540,7 +9540,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08ffec68-8129-45c9-b736-bb9d8c1969f6")
-		(property "Reference" "R_current_limit3"
+		(property "Reference" "Rcl2"
 			(at 535.94 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9602,7 +9602,7 @@
 		(instances
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
-					(reference "R_current_limit3")
+					(reference "Rcl2")
 					(unit 1)
 				)
 			)
@@ -9620,7 +9620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ab60eb2-d582-4cb7-afd6-b18f70c76bdd")
-		(property "Reference" "R_current_limit4"
+		(property "Reference" "Rcl22"
 			(at 519.43 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9684,7 +9684,7 @@
 		(instances
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
-					(reference "R_current_limit4")
+					(reference "Rcl22")
 					(unit 1)
 				)
 			)
@@ -9943,7 +9943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "136885a4-8b42-4206-bcef-d5a935cd3bb3")
-		(property "Reference" "R_current_limit2"
+		(property "Reference" "Rcl12"
 			(at 450.85 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10007,7 +10007,7 @@
 		(instances
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
-					(reference "R_current_limit2")
+					(reference "Rcl12")
 					(unit 1)
 				)
 			)
@@ -10715,7 +10715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30c54474-034d-42b7-a727-8def4e7e8d35")
-		(property "Reference" "R_current_sense1"
+		(property "Reference" "Rs1"
 			(at 485.14 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10779,7 +10779,7 @@
 		(instances
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
-					(reference "R_current_sense1")
+					(reference "Rs1")
 					(unit 1)
 				)
 			)
@@ -13671,7 +13671,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78ded1b1-7b37-4df1-87b5-f379f6931101")
-		(property "Reference" "R_current_limit1"
+		(property "Reference" "Rcl11"
 			(at 467.36 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13733,7 +13733,7 @@
 		(instances
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
-					(reference "R_current_limit1")
+					(reference "Rcl11")
 					(unit 1)
 				)
 			)
@@ -18662,7 +18662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f74f8828-362e-4114-b613-dd2d4cb6263a")
-		(property "Reference" "R_current_sense2"
+		(property "Reference" "Rs2"
 			(at 553.72 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18726,7 +18726,7 @@
 		(instances
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
-					(reference "R_current_sense2")
+					(reference "Rs2")
 					(unit 1)
 				)
 			)
