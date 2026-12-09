@@ -4982,12 +4982,6 @@
 		(uuid "19251823-e7eb-434f-9b1e-6602f3d1c6c8")
 	)
 	(junction
-		(at 30.48 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "287f7cd0-f5f0-425e-8a4f-5335bade5581")
-	)
-	(junction
 		(at 513.08 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5172,6 +5166,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a15f5b6a-aafc-4cf7-9a81-7328975340a4")
+	)
+	(junction
+		(at 194.31 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1e55a48-144a-4714-a9cc-3a92ca778a16")
 	)
 	(junction
 		(at 151.13 35.56)
@@ -5370,6 +5370,10 @@
 	(no_connect
 		(at 125.73 43.18)
 		(uuid "379e1f0c-9225-45aa-b524-a37288d9156f")
+	)
+	(no_connect
+		(at 212.09 97.79)
+		(uuid "3930e9bf-175b-49f7-b72c-6d365ccce8dc")
 	)
 	(no_connect
 		(at 237.49 92.71)
@@ -5771,6 +5775,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 44.45) (xy 194.31 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d542355-d15a-4438-9875-8b2d9b9fb91d")
+	)
+	(wire
+		(pts
 			(xy 485.14 86.36) (xy 502.92 86.36)
 		)
 		(stroke
@@ -5858,16 +5872,6 @@
 			(type default)
 		)
 		(uuid "267a3c53-a718-4cde-a87c-5a88322de2c5")
-	)
-	(wire
-		(pts
-			(xy 30.48 72.39) (xy 30.48 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26889908-3785-48a1-8ce8-23fd51468747")
 	)
 	(wire
 		(pts
@@ -6101,16 +6105,6 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 74.93) (xy 30.48 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c7fbcfc-f364-4a4a-b7cd-02363f43511d")
-	)
-	(wire
-		(pts
 			(xy 497.84 52.07) (xy 509.27 52.07)
 		)
 		(stroke
@@ -6208,6 +6202,16 @@
 			(type default)
 		)
 		(uuid "47e09cd3-6146-4f89-a8d4-b38a3c0a838f")
+	)
+	(wire
+		(pts
+			(xy 180.34 44.45) (xy 180.34 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48cfaeab-10cd-4b6f-a649-a358fe4fc73d")
 	)
 	(wire
 		(pts
@@ -6401,16 +6405,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 97.79) (xy 242.57 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cea3019-fc6a-4d8c-9627-ffa2c142334e")
-	)
-	(wire
-		(pts
 			(xy 256.54 52.07) (xy 257.81 52.07)
 		)
 		(stroke
@@ -6428,6 +6422,16 @@
 			(type default)
 		)
 		(uuid "5e847183-c4b2-4480-b0dc-799876a50680")
+	)
+	(wire
+		(pts
+			(xy 237.49 97.79) (xy 238.76 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5efbb984-fe56-4d0a-b322-5dffc2078f58")
 	)
 	(wire
 		(pts
@@ -6781,16 +6785,6 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 72.39) (xy 30.48 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8886dc8f-820a-4bba-983b-7d96c70f5b98")
-	)
-	(wire
-		(pts
 			(xy 234.95 44.45) (xy 234.95 43.18)
 		)
 		(stroke
@@ -6931,6 +6925,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 67.31) (xy 39.37 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9678b40d-646d-4254-b946-fea1ba192a19")
+	)
+	(wire
+		(pts
 			(xy 516.89 137.16) (xy 516.89 133.35)
 		)
 		(stroke
@@ -7061,7 +7065,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 74.93) (xy 30.48 74.93)
+			(xy 26.67 74.93) (xy 40.64 74.93)
 		)
 		(stroke
 			(width 0)
@@ -7141,6 +7145,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 69.85) (xy 39.37 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa2b9005-699f-4eeb-b729-31ac9e08c752")
+	)
+	(wire
+		(pts
 			(xy 54.61 78.74) (xy 54.61 74.93)
 		)
 		(stroke
@@ -7191,16 +7205,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 95.25) (xy 242.57 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad4642d0-724b-4853-83bb-9c82608b2c0b")
-	)
-	(wire
-		(pts
 			(xy 509.27 63.5) (xy 509.27 68.58)
 		)
 		(stroke
@@ -7211,7 +7215,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 43.18) (xy 194.31 46.99)
+			(xy 194.31 43.18) (xy 194.31 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7268,6 +7272,16 @@
 			(type default)
 		)
 		(uuid "b406c0a2-934c-4a49-b60b-458d1ab54e1a")
+	)
+	(wire
+		(pts
+			(xy 237.49 95.25) (xy 238.76 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4775f9a-0135-4b87-bc8d-52a1a1beac02")
 	)
 	(wire
 		(pts
@@ -7428,6 +7442,16 @@
 			(type default)
 		)
 		(uuid "c5366855-00e9-464a-bf60-c65d27846f9a")
+	)
+	(wire
+		(pts
+			(xy 207.01 44.45) (xy 207.01 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c571080a-d03e-4130-a56c-883739f52a2e")
 	)
 	(wire
 		(pts
@@ -7681,7 +7705,17 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 43.18) (xy 207.01 43.18)
+			(xy 194.31 44.45) (xy 207.01 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e294025b-9a47-4a0a-b738-88900a386629")
+	)
+	(wire
+		(pts
+			(xy 180.34 44.45) (xy 194.31 44.45)
 		)
 		(stroke
 			(width 0)
@@ -7768,16 +7802,6 @@
 			(type default)
 		)
 		(uuid "e9270cc1-9b49-4615-95d0-ba4c9c0b1397")
-	)
-	(wire
-		(pts
-			(xy 26.67 67.31) (xy 30.48 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb33408a-6f83-46d2-9ed9-bfd8cb1210f1")
 	)
 	(wire
 		(pts
@@ -7888,6 +7912,16 @@
 			(type default)
 		)
 		(uuid "f61ef09e-fb95-4135-914a-30f41708b7df")
+	)
+	(wire
+		(pts
+			(xy 26.67 72.39) (xy 30.48 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6e8d016-4651-406b-a9f8-08c2e7bdb077")
 	)
 	(wire
 		(pts
@@ -8629,7 +8663,7 @@
 	)
 	(global_label "FLASH-"
 		(shape input)
-		(at 242.57 97.79 0)
+		(at 238.76 95.25 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8639,7 +8673,7 @@
 		)
 		(uuid "ad097443-362d-4588-8e20-a91a3e587a2a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.8729 97.79 0)
+			(at 249.0629 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8928,7 +8962,7 @@
 	)
 	(global_label "FLASH+"
 		(shape input)
-		(at 242.57 95.25 0)
+		(at 238.76 97.79 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8938,7 +8972,7 @@
 		)
 		(uuid "dc0e9860-be03-4a41-80d1-20ddbb82392b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.8729 95.25 0)
+			(at 249.0629 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8997,7 +9031,7 @@
 	)
 	(global_label "VBUS"
 		(shape input)
-		(at 30.48 67.31 0)
+		(at 30.48 72.39 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9007,7 +9041,7 @@
 		)
 		(uuid "e668fd2f-e3f4-48ff-9453-2c5fdea8b410")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 38.3638 67.31 0)
+			(at 38.3638 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9771,7 +9805,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LIDARscanner footprint lib:Push Button"
 			(at 187.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10056,6 +10090,84 @@
 			(project "LIDAR face scanner"
 				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 39.37 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15d37542-d685-492f-bb8f-85c35950ff5a")
+		(property "Reference" "#PWR039"
+			(at 39.37 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 39.37 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 39.37 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7b18442-278f-460d-9efb-960a63863b86")
+		)
+		(instances
+			(project "LIDAR face scanner"
+				(path "/570a50f3-9f2a-4f39-8680-d860d5c39c3c"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -12168,7 +12280,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LIDARscanner footprint lib:Push Button"
 			(at 205.74 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15772,7 +15884,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LIDARscanner footprint lib:Connector"
 			(at 21.59 67.31 0)
 			(hide yes)
 			(show_name no)
