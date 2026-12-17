@@ -21,6 +21,27 @@
 #include "usb_device.h"
 #include "usbd_cdc_if.h"
 #include "motorcontrol.h"
+#include "stm32l4xx_hal_conf.h"
+
+/*tof sensor*/
+
+#include "vl53l0x_api_strings.h"
+#include "vl53l0x_api.h"
+#include "vl53l0x_def.h"
+#include "vl53l0x_device.h"
+#include "vl53l0x_interrupt_threshold_settings.h"
+#include "vl53l0x_tuning.h"
+
+
+
+/*tof sensor platform shiz*/
+#include "vl53l0x_i2c_platform.h"
+#include "vl53l0x_platform_log.h"
+#include "vl53l0x_platform.h"
+#include "vl53l0x_types.h"
+
+
+
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -72,13 +93,11 @@ static void MX_I2C1_Init(void);
 
 
 #define XSHUT 4
+#define USB_BUF_LEN_RX 128
+#define USB_BUF_LEN_TX 64
+uint16_t usb_tx_buf[USB_BUF_LEN_TX];
 
-#define USB_BUF_LEN 128
-uint8_t usb_tx_buf[USB_BUF_LEN];
-uint16_t usb_tx_buf_len;
-
-uint8_t usb_rx_buff[USB_BUF_LEN];
-uint16_t usb_rx_buff_len;
+uint8_t usb_rx_buff[USB_BUF_LEN_RX];
 unint8_t usb_rx_flag=0;
 
 int motor1_encA=0;
@@ -100,7 +119,7 @@ int sweep_angle_LR = 45;
 int sweep_angle_UD = 45;
 int pul_per_sweep = =480;
 
-
+VL53L0X_RangingMeasurementData_t measurement_data;
 
 
 uint32_t get_time_difference(uint32_t prev, uint32_t now){//just in case it measures after an overflow
@@ -112,7 +131,6 @@ uint32_t get_time_difference(uint32_t prev, uint32_t now){//just in case it meas
 
 int main(void)
 {
-  pul_per_sweep
   /* USER CODE BEGIN 1 */
 
   /* USER CODE END 1 */
@@ -143,13 +161,59 @@ int main(void)
   
   HAL_GPIO_WritePin(GPIOA, XSHUT, GPIO_PIN_SET);
   /*more api shisz*/
-  VL53L0X_DataInit()
-  VL53L0X_PerformRefCalibration()
 
   /*establish USB connection*/
   
   MX_USB_DEVICE_Init();
-  VL53L0X_SetDeviceMode();
+  
+    VL53L0X_Error Status = VL53L0X_ERROR_NONE;
+    VL53L0X_Dev_t MyDevice;
+    VL53L0X_Dev_t *pMyDevice = &MyDevice;
+    VL53L0X_Version_t     Version;
+    VL53L0X_Version_t     *pVersion   = &Version;
+    VL53L0X_DeviceInfo_t     DeviceInfo;
+
+    pMyDevice->I2cDevAddr      = 0x52;
+    pMyDevice->comms_type      =  1;
+    pMyDevice->comms_speed_khz =  400;
+
+    Status = VL53L0X_i2c_init(SerialCommStr, 460800);
+    if (Status != VL53L0X_ERROR_NONE) {
+        Status = VL53L0X_ERROR_CONTROL_INTERFACE;
+        init_done = 1;
+    } else
+        printf ("Init Comms\n");
+
+    
+    if(Status == VL53L0X_ERROR_NONE)
+    {
+        status_int = VL53L0X_GetVersion(pVersion);
+        if (status_int != 0)
+            Status = VL53L0X_ERROR_CONTROL_INTERFACE;
+    }
+
+
+    if (Status ==VL53L0X_ERROR_NONE){
+      Status = VL53L0X_DataInit(&MyDevice); 
+    }
+
+        if(Status == VL53L0X_ERROR_NONE)
+    {
+        Status = VL53L0X_GetDeviceInfo(&MyDevice, &DeviceInfo);
+        if(Status == VL53L0X_ERROR_NONE)
+        {
+        if ((DeviceInfo.ProductRevisionMinor != 1) && (DeviceInfo.ProductRevisionMinor != 1)) {
+
+                Status = VL53L0X_ERROR_NOT_SUPPORTED;
+            }
+        }
+    }
+
+
+
+
+
+  VL53L0X_SetDeviceMode(MyDevice,VL53L0X_DEVICEMODE_SINGLE_RANGING);
   
 
 
@@ -254,6 +318,7 @@ int main(void)
             motor2_encB=0;
 
             //loop lr then down
+            uint8_t tx_buff_index=0;
             while (motor2_encA<=pul_per_sweep){
               do {
                   if (motor2_encB % 2==0){
@@ -265,10 +330,20 @@ int main(void)
                   while (motor1_enc_temp<=motor1_encA){ //wait till single pulse 
                     ;
                   }
-                  motor1_enc_temp=motor1_encA;
-                  VL53L0X_PerformSingleRangingMeasurement(); //deal with later
                   motor_1_stop();
+                  motor1_enc_temp=motor1_encA;
+
+                  VL53L0X_PerformSingleRangingMeasurement(MyDevice,&measurement_data);
+                   //deal with later
+                  usb_tx_buf[tx_buff_index] = measurement_data.RangeMilliMeter;
+                  tx_buff_index++;
+                  if (tx_buff_index>=USB_BUF_LEN_TX){
+                      CDC_Transmit_FS(usb_tx_buf,128);
+                      tx_buf_index=0;
+                  }
+                  
                 } while (motor1_encA<pul_per_sweep);
+              motor1_enc_temp=0;
               motor2_down(5);
               while(motor2_enc_temp <= motor2_encA){
                 ;
@@ -276,15 +351,9 @@ int main(void)
                motor2_enc_temp=motor2_encA;
               motor2_stop();
             }
+            CDC_Transmit_FS(usb_tx_buf,tx_buf_index-1);
             
           }
-            
-
-	  
-	 
-	  
-	  
-	  
   }
 }
 
